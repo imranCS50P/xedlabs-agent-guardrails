@@ -1,0 +1,17 @@
+[project]
+name = "xedlabs-agent-guardrails"
+version = "0.1.0"
+description = "Deterministic LangGraph state-machine guardrails and air-gapped RAG citation verifiers by XedLabs."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "Imran Rehman", email = "contact@xedlabs.online" }
+]
+dependencies = [
+  "pydantic>=2.7.0"
+]
+
+[project.urls]
+Homepage = "https://xedlabs.online/"
+Documentation = "https://xedlabs.online/llms-full.txt"
+Repository = "https://github.com/imranCS50P/xedlabs-agent-guardrails"
